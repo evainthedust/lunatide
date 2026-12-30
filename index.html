@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#141522">
+  <title>潮汐月城 · LUNATIDE — After the Tide</title>
+  <meta name="description" content="跨过退潮时的长桥，探访潮汐月城的四处遗迹，翻阅漂流者、骑士与记录者的档案。">
+  <link rel="preload" as="image" href="assets/moonrise.webp">
+  <link rel="icon" href="assets/seal.svg">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="interactive.css">
+  <script defer src="script.js?v=3"></script>
+  <script defer src="interactive.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top" aria-label="潮汐月城首页"><img id="siteLogo" src="assets/seal.svg" alt=""><span>LUNATIDE</span></a>
+    <nav id="nav" aria-label="主导航">
+      <a href="#top" aria-current="location">首页</a>
+      <a href="#world">世界观</a>
+      <a href="#scenes">场景图鉴</a>
+      <a href="#characters">角色档案</a>
+      <a href="#video">影像馆</a>
+    </nav>
+    <div class="tools">
+      <button id="fullscreen" class="icon" title="全屏浏览" aria-label="全屏浏览"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+      <button id="uiToggle" class="icon" title="外观设置" aria-label="外观设置" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24"><path d="m9.6 3 .5-1h3.8l.6 2.3 2.7 1.5 2.2-.6 1.9 3.3-1.7 1.7v3.5l1.7 1.7-1.9 3.3-2.2-.6-2.7 1.5-.6 2.4h-3.8l-.6-2.4-2.7-1.5-2.2.6-1.9-3.3 1.7-1.7v-3.5L2.7 8.5l1.9-3.3 2.2.6 2.7-1.5Z"/><circle cx="12" cy="12" r="3.6"/></svg>
+      </button>
+      <button id="menu" class="icon" aria-label="菜单" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 6H22M2 12H22M2 18H22"/></svg></button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-bg" id="heroBg"></div>
+      <div id="stardust" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="crown" aria-hidden="true">
+          <svg viewBox="0 0 380 88" fill="none" stroke="currentColor">
+            <g stroke-width=".7"><path d="M25 81Q190-1 355 81M67 76Q190 8 313 76M97 57H283"/><circle cx="190" cy="49" r="25"/><circle cx="190" cy="49" r="20"/><path d="M190 0V88M147 49H233M172 31L208 67M208 31L172 67"/><path d="M190 11L200 40L223 49L200 58L190 82L180 58L157 49L180 40Z"/></g>
+            <path fill="currentColor" stroke="none" d="M190 0Q191 47 226 49Q192 50 190 86Q188 51 154 49Q188 47 190 0M122 48L124 55L130 57L124 59L122 66L120 59L114 57L120 55ZM258 48L260 55L266 57L260 59L258 66L256 59L250 57L256 55Z"/>
+          </svg>
+        </div>
+        <h1 id="title"><span class="wordmark">LUNATIDE</span><span class="cn">潮汐月城</span></h1>
+        <p class="sub">AFTER THE TIDE</p>
+        <div class="phases" aria-hidden="true"></div>
+        <div class="hero-actions">
+          <button class="btn" id="enter"><span>进入月城</span></button>
+          <button class="watch" data-film><span class="play"></span>观看宣传片</button>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#world" aria-label="向下探索"><span>向下探索</span><i></i></a>
+    </section>
+    <section id="world" class="section">
+      <div class="section-banner" id="bannerWorld"><small>WORLD</small><h2>世界观</h2></div>
+      <div class="world-grid">
+        <div class="world-text">
+          <h3>退潮之后，月城浮现。</h3>
+          <p>每逢满月，海水会沿着钟楼的石阶退下去，露出一座无人居住的城。有人来找回丢失的名字，有人趁着潮声，把最后一段记忆留在这里。</p>
+          <div class="world-dims">
+            <details open><summary>地理 · 潮汐长桥</summary><p>城建在一片浅海之上，长桥只在退潮时连通两岸。第一声钟响，旧街露出水面。第三声钟响，海水收回街道。</p></details>
+            <details><summary>生物 · 月城居民与潮百合</summary><p>渡船人靠辨认钟声领路，抄写员在塔楼里保管姓名。白色的潮百合总比水面早一刻合上花瓣，提醒迷路的人回头。</p></details>
+            <details><summary>魔法 · 记忆与月晶</summary><p>留在水里的记忆会凝成透明的月晶。隔着光看它，你能认出一段旧日景象。若把它握得太久，就会忘掉自己的一件小事。</p></details>
+            <details><summary>科技 · 星仪与潮钟</summary><p>记录者用星仪核对月相，在潮汐表上标出长桥露出水面的时刻。钟楼里的铜轮每转过一道刻痕，桥头就会响起一声钟。</p></details>
+            <details><summary>文化 · 送潮礼</summary><p>离城的人会把一盏纸灯放进海里，灯底写着自己愿意留下的回忆。骑士每晚都在岸边数灯，确认没有人落在城中。</p></details>
+            <details><summary>形而上 · 遗忘之后</summary><p>如果忘了自己的名字，你还是原来的你吗？记录者把旧名写进档案，漂流者却将刻着名字的月晶放回海里。骑士只问她，明天想让人怎么称呼。</p></details>
+          </div>
+        </div>
+        <div><div class="scene-map"><img loading="lazy" src="assets/atlas.webp" alt="潮汐月城全景地图"><div id="pins"></div></div><button class="link relation" id="toMap">展开月城地图</button></div>
+      </div>
+    </section>
+    <section id="scenes" class="section">
+      <div class="section-banner" id="bannerScenes"><small>LANDSCAPES</small><h2>场景图鉴</h2></div>
+      <div id="sceneStage" class="scene-stage">
+        <button class="main-scene zoom" aria-label="放大场景"><img id="sceneImg" loading="lazy" src="assets/scene-1.webp" alt="归月长桥"></button>
+        <div class="scene-text"><h3 id="sceneName"></h3><p id="sceneStory"></p><button class="link" id="sceneMore">查看画作</button></div>
+      </div>
+      <div class="thumbs" id="sceneList"></div>
+    </section>
+    <section id="characters" class="section">
+      <div class="section-banner" id="bannerCharacters"><small>CHARACTERS</small><h2>角色档案</h2></div>
+      <div id="cast"></div>
+      <div id="armory"></div>
+      <button class="relation link" id="relations">查看人物关系</button>
+    </section>
+    <section id="video" class="section">
+      <div class="section-banner" id="bannerVideo"><small>GALLERY</small><h2>影像馆</h2></div>
+      <button class="film-cover" data-film><img loading="lazy" src="assets/film-poster.jpg" alt=""><span><span class="play"></span>潮汐月城<small>宣传片　·　00:32</small></span></button>
+      <h3 class="gallery-title">月下绘卷</h3>
+      <div id="plates"></div>
+      <h3 class="gallery-title">交互体验</h3>
+      <div id="screens"></div>
+    </section>
+  </main>
+  <footer><a class="logo" href="#top"><img alt="" src="assets/seal.svg">LUNATIDE</a><span>潮汐月城 · 退潮之后</span><a href="#top">返回顶部</a></footer>
+  <dialog id="reader"><button class="close" aria-label="关闭">×</button><div id="page"></div></dialog>
+  <dialog id="uiPanel">
+    <button class="close" aria-label="关闭设置">×</button>
+    <h3>外观设置</h3><p>图片和配色仅保存在当前浏览器。</p>
+    <div id="preferences"></div>
+    <label class="pref">强调色<input type="color" data-color="--gold" value="#e3dafc"></label>
+    <label class="pref">减少动态效果<input id="still" type="checkbox"></label>
+    <button class="link" id="uiReset">恢复默认外观</button>
+  </dialog>
+  <dialog id="game" aria-label="月城交互界面"><div id="bar"></div><div id="stage"></div></dialog>
+  <dialog id="viewer" aria-label="查看原画"><div id="viewTools"></div><div id="canvas"><img id="large" draggable="false" alt=""></div></dialog>
+  <template id="filmPlayer">
+    <video controls playsinline autoplay preload="metadata" aria-label="潮汐月城宣传片" poster="assets/film-poster.jpg">
+      <source src="https://lunatide-after-the-tide-moon-archive.bushydeer65536.chatgpt.site/assets/lunatide.mp4" type="video/mp4">
+    </video>
+    <div class="copy" id="filmHelp" hidden><p>当前网络无法加载宣传片。</p><a class="link" href="https://lunatide-after-the-tide-moon-archive.bushydeer65536.chatgpt.site/#video" target="_blank" rel="noopener noreferrer">前往原站影像馆 ↗</a></div>
+  </template>
+</body>
+</html>
+
